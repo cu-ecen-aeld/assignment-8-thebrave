@@ -1,0 +1,9 @@
+{
+  "features": {
+    "ghcr.io/nils-geistmann/devcontainers-features/create-remote-user:0": {
+      "version": "0.0.5",
+      "resolved": "ghcr.io/nils-geistmann/devcontainers-features/create-remote-user@sha256:b463ea21f3180d3d1a8425181858e97490940527aa89f8be7e238e9e13868d65",
+      "integrity": "sha256:b463ea21f3180d3d1a8425181858e97490940527aa89f8be7e238e9e13868d65"
+    }
+  }
+}
