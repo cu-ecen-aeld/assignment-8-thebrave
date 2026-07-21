@@ -46,8 +46,6 @@ do_install:append() {
 	install -m 0755 ${WORKDIR}/ldd-modules ${D}${sysconfdir}/init.d
 	install -m 0755 ${WORKDIR}/scull_load ${D}/sbin
 	install -m 0755 ${WORKDIR}/scull_unload ${D}/sbin
-	install -m 0755 ${WORKDIR}/module_load ${D}/sbin
-	install -m 0755 ${WORKDIR}/module_unload ${D}/sbin
 }
 
 # Package the init script into the main package ${PN}
