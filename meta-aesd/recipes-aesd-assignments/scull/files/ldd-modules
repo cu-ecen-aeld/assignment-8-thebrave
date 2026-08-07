@@ -8,14 +8,10 @@ export PATH="${PATH:+$PATH:}/usr/sbin:/sbin"
 
 do_start(){
     /sbin/scull_load
-    /sbin/module_load faulty
-    modprobe hello
 }
 
 do_stop(){
     /sbin/scull_unload
-    /sbin/module_unload faulty
-    rmmod hello
 }
 
 case "$1" in

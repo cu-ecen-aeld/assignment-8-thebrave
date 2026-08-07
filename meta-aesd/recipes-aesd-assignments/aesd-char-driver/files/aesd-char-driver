@@ -1,0 +1,33 @@
+#!/bin/bash -e
+
+# Quick start-stop-daemon example, derived from Debian /etc/init.d/ssh
+
+NAME=aesdchar
+
+export PATH="${PATH:+$PATH:}/usr/sbin:/sbin"
+
+do_start(){
+    /sbin/aesdchar_load
+}
+
+do_stop(){
+    /sbin/aesdchar_unload
+}
+
+case "$1" in
+  start)
+        echo -n "Starting daemon: "$NAME
+        do_start
+        echo "."
+        ;;
+  stop)
+        echo -n "Stopping daemon: "$NAME
+        do_stop
+        echo "."
+        ;;
+  *)
+        echo "Usage: "$1" {start|stop}"
+        exit 1
+esac
+
+exit 0

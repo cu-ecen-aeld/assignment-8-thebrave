@@ -35,3 +35,4 @@ fi
 
 set -e
 bitbake core-image-aesd
+# bitbake core-image-aesd -c populate_sdk
