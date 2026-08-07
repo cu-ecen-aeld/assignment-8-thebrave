@@ -11,7 +11,7 @@ SRC_URI = "git://git@github.com/cu-ecen-aeld/assignments-3-and-later-thebrave;pr
 
 PV = "1.0+git${SRCPV}"
 # TODO: set to reference a specific commit hash in your assignment repo
-SRCREV = "b41decbf062df23b8740b279d5fa6e5b18ee32e4"
+SRCREV = "023f97d9ed4f0c716ffce0638fefea42b9e6a77b"
 
 # This sets your staging directory based on WORKDIR, where WORKDIR is defined at 
 # https://docs.yoctoproject.org/ref-manual/variables.html?highlight=workdir#term-WORKDIR

@@ -15,7 +15,7 @@ inherit module update-rc.d
 
 PV = "1.0+git${SRCPV}"
 # TODO: set to reference a specific commit hash in your assignment repo
-SRCREV = "b41decbf062df23b8740b279d5fa6e5b18ee32e4"
+SRCREV = "023f97d9ed4f0c716ffce0638fefea42b9e6a77b"
 
 EXTRA_OEMAKE += " -C ${STAGING_KERNEL_DIR} M=${S}"
 
